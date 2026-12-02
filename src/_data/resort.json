@@ -189,7 +189,7 @@
         {
           "image": "/uploads/superior-twin.webp",
           "alt": "",
-          "caption": "Botanical concept artwork. Room photography will follow."
+          "caption": ""
         }
       ],
       "amenities": [
@@ -204,7 +204,7 @@
         }
       ],
       "title": "Superior Twin Room",
-      "image": "/assets/garden.svg",
+      "image": "/uploads/superior-twin.webp",
       "seo": {
         "title": "Superior Room — Sophia’s Garden, Coron",
         "description": "Stay in the Superior Twin at Sophia’s Garden in Coron, Palawan. A 19 m² room with two single beds, a terrace and garden views.",
@@ -248,7 +248,7 @@
       "imageAlt": "",
       "gallery": [
         {
-          "image": "/assets/garden.svg",
+          "image": "/uploads/premier-deluxe-quad.webp",
           "alt": "",
           "caption": "Botanical concept artwork. Suite photography will follow."
         }
