@@ -378,9 +378,9 @@
     "heroAlt": "",
     "invitationAlt": "",
     "title": "A garden, quietly waiting.",
-    "memoryImage": "/uploads/lagoon.webp",
+    "memoryImage": "/uploads/garden-day.webp",
     "monogram": "SG",
-    "invitationBody": "We’re refreshing the rooms and tending the garden. Request an email from our team when opening news is ready.",
+    "invitationBody": "We’re opening our doors on December 18th to new bookings, get in touch for opening offers.",
     "stayBody": "Open the door to the garden. Find a place to settle in, slow down, and make the day your own.",
     "seo": {
       "title": "Sophia’s Garden — A garden retreat in Coron, Palawan",
@@ -408,6 +408,6 @@
         "url": "/explore/"
       }
     ],
-    "invitationTitle": "An invitation, when it’s time."
+    "invitationTitle": "Get in touch."
   }
 }
