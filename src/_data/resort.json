@@ -233,7 +233,7 @@
         }
       ],
       "title": "Superior Double Room",
-      "image": "/assets/garden.svg",
+      "image": "/uploads/superior-double.webp",
       "seo": {
         "title": "Premier Room — Sophia’s Garden, Coron",
         "description": "Discover the Superior Double at Sophia’s Garden in Coron, Palawan. A cosy 19 m² room with a double bed, a terrace and garden views.",
@@ -262,7 +262,7 @@
         }
       ],
       "title": "Deluxe Room",
-      "image": "/assets/garden.svg",
+      "image": "/uploads/deluxe-triple.webp",
       "seo": {
         "title": "Penthouse Suite — Sophia’s Garden, Coron",
         "description": "Explore the 48 m² Deluxe Room at Sophia’s Garden in Coron, Palawan, with a queen bed, a single bed, a balcony and garden views.",
@@ -280,7 +280,7 @@
       "size": "48 m²",
       "summary": "A shared stay for four, with twin beds, a bunk bed, and a balcony above the garden.",
       "body": "For trips with friends and family days away. Our 48 m² Premier Deluxe Quad has two single beds and a bunk bed, giving four guests a comfortable place to return to after exploring Coron.\n\nEnjoy the garden views from your balcony, gather for a meal, and make tomorrow’s plans together. Some days are best when there’s someone to share them with.",
-      "image": "/uploads/placeholder-room.png"
+      "image": "/uploads/premier-deluxe-quad.webp"
     },
     {
       "seo": {
@@ -293,7 +293,7 @@
       "size": "48 m²",
       "summary": "Room for four to make themselves at home, with two queen beds and a private balcony.",
       "body": "A comfortable place for the whole day’s stories. Our 48 m² Family Room has two queen beds and a balcony overlooking the pool or garden, with space for up to four guests.\n\nSpend your days exploring Coron together or enjoying a slower afternoon at the resort. When it’s time to come in, settle down, and start thinking about tomorrow, your room is ready.",
-      "image": "/uploads/placeholder-room.png"
+      "image": "/uploads/family.webp"
     },
     {
       "seo": {
@@ -306,7 +306,7 @@
       "size": "48 m²",
       "summary": "A little time for two, with a king bed and a balcony overlooking the pool or garden.",
       "body": "For a new beginning, an anniversary, or simply time away together. Our 48 m² Honeymoon Room offers a king bed and a balcony with views of the pool or garden.\n\nEase into the morning, spend the day discovering Coron, and return for a quiet evening at Sophia’s Garden. There’s room to slow down and enjoy each other’s company.",
-      "image": "/uploads/placeholder-room.png"
+      "image": "/uploads/honeymoon.webp"
     }
   ],
   "booking": {
