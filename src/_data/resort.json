@@ -312,14 +312,14 @@
   "booking": {
     "enabled": false,
     "propertyCode": "",
-    "body": "Check confirmed availability and rates through our official booking engine.",
+    "body": "We are excited to announce that bookings are now open. Please use any of the below links with our affiliate partners to book.\n\n\n\n[Book Sophia's Garden on Expedia](https://www.expedia.com.ph/Sophias-Garden-Resort.h139211861.Hotel-Information?challengeReferer=www.expedia.com.sg&currency=PHP&locale=en_PH&siteid=68)\n\n[Book Sophia's Garden on Klook](https://www.klook.com/en-SG/hotels/detail/80735-sophias-garden-resort/?spm=LanguageCurrencySelectionPopup.PopularCurrency_LIST&clickId=9d29146da7)",
     "mode": "link",
     "externalLabel": "Open our secure booking engine ↗",
     "loadLabel": "Load secure booking engine",
     "embedNotice": "Loading the booking engine connects to Cloudbeds, which handles availability, reservations and payment information. Its own privacy and cookie practices apply.",
     "bookingUrl": "",
     "title": "Your next garden memory.",
-    "closedMessage": "Reservations are not open yet. Please contact our team or request opening updates.",
+    "closedMessage": "Direct bookings will be accepted from January 2027, with special offers.",
     "seo": {
       "title": "Book your stay — Sophia’s Garden, Coron",
       "description": "Book directly with Sophia’s Garden using our official booking engine when reservations open.",
